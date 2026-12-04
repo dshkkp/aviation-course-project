@@ -1,0 +1,13 @@
+Аэропорт,Модель,Precision,Recall,F1
+Все аэропорты,Seasonal Naive,0.657,0.657,0.657
+Все аэропорты,CatBoost,0.696,0.836,0.76
+EHAM,Seasonal Naive,0.692,0.692,0.692
+EHAM,CatBoost,0.706,0.863,0.777
+LEMD,Seasonal Naive,0.585,0.581,0.583
+LEMD,CatBoost,0.603,0.847,0.705
+LFPG,Seasonal Naive,0.321,0.333,0.327
+LFPG,CatBoost,0.625,0.49,0.549
+LIRF,Seasonal Naive,0.792,0.792,0.792
+LIRF,CatBoost,0.752,0.915,0.826
+LSZH,Seasonal Naive,0.735,0.728,0.732
+LSZH,CatBoost,0.784,0.883,0.831

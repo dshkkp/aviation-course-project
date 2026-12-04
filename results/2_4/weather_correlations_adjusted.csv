@@ -1,0 +1,6 @@
+airport_icao,temperature_2m_mean,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max
+EHAM,0.006,-0.025,-0.018,-0.028
+LEMD,0.081,0.003,-0.067,-0.077
+LFPG,0.057,0.069,0.214,0.225
+LIRF,0.021,-0.047,-0.048,-0.046
+LSZH,0.026,0.001,-0.078,-0.072

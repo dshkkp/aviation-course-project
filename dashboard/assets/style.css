@@ -1,0 +1,56 @@
+.block-container {max-width: 1400px; padding-top: 4.5rem; padding-bottom: 2.0rem;}
+[data-testid="stSidebar"] {border-right: 1px solid #E5EAF0;}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h3 {margin-bottom: 0.2rem;}
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-radius: 0;
+    padding: 12px 14px;
+}
+[data-testid="stMetricLabel"] {font-size: 0.92rem;}
+[data-testid="stMetricValue"] {font-size: 1.7rem; line-height: 1.1;}
+.small-note {color:#5E6E7E; font-size:0.94rem;}
+.page-title {font-size:2.1rem; font-weight:700; color:#142230; margin-bottom:0.5rem; line-height:1.15;}
+
+
+.info-box {
+    background:#FFFFFF; border:1px solid #E5EAF0; border-radius:0;
+    padding:14px 16px; margin-bottom:16px;
+}
+.section-note {font-size:0.95rem; color:#536273; margin-top:-0.2rem; margin-bottom:0.7rem;}
+[data-testid="stVerticalBlockBorderWrapper"], [data-testid="stVerticalBlockBorderWrapper"] > div {border-radius:0 !important;}
+[data-testid="stMetric"] {border-radius:0 !important;}
+[data-testid="stHeadingWithActionElements"] a {display:none !important;}
+[data-testid="stAppViewContainer"], [data-testid="stSidebar"] {font-family: Arial, sans-serif;}
+
+
+.overview-metric {
+    background: #fff;
+    border: 1px solid #E5EAF0;
+    border-radius: 0;
+    padding: 12px 14px;
+    min-height: 108px;
+    min-width: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.overview-metric-label {
+    font-size: 0.94rem;
+    line-height: 1.25;
+    min-height: 2.5em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.overview-metric-value {
+    font-size: clamp(1.1rem, 1.8vw, 1.8rem);
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {
+    white-space: normal !important;
+    text-overflow: clip !important;
+    overflow-wrap: anywhere;
+    overflow: visible !important;
+}

@@ -1,0 +1,7 @@
+Признак,Важность (%)
+flight_movements_lag_1,54.46
+flight_movements_lag_7,23.95
+flight_movements_lag_14,16.08
+weekday,3.96
+airport_icao,0.9
+month,0.65
