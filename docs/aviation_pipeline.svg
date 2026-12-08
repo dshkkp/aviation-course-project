@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="880" viewBox="0 0 1100 880">
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7.8" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 z" fill="#4a4a4a"/></marker></defs>
+<rect width="1100" height="880" fill="white"/>
+<polyline points="120,84 120,116" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="335,84 335,116" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,84 550,116" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="765,84 765,116" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="980,84 980,116" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="120,200 120,240" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="335,200 335,240" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,200 550,240" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="765,200 765,240" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="980,200 980,240" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,304 550,336" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="180,526 180,556" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="445,400 445,424 180,424 180,448" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,526 550,556" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,400 550,448" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="920,526 920,556" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="655,400 655,424 920,424 920,448" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="180,634 180,674" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="550,634 550,674" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="920,634 920,674" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="330,738 330,788" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<polyline points="770,738 770,788" stroke="#4a4a4a" stroke-width="1.25" fill="none" marker-end="url(#arrow)"/>
+<rect x="20" y="20" width="200" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="120.0" y="47.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">OPDI</text>
+<text x="120.0" y="69.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Parquet · рейсы</text>
+<rect x="20" y="116" width="200" height="84" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="120.0" y="143.0" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="bold" fill="#202020" text-anchor="middle">Фильтрация рейсов</text>
+<text x="120.0" y="165.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Международные рейсы</text>
+<text x="120.0" y="184.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Агрегация по периодам</text>
+<rect x="235" y="20" width="200" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="335.0" y="47.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Eurostat</text>
+<text x="335.0" y="69.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">XML · статистика</text>
+<rect x="235" y="116" width="200" height="84" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="335.0" y="144.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Разбор XML</text>
+<text x="335.0" y="166.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Месячные показатели</text>
+<text x="335.0" y="185.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Преобразование полей</text>
+<rect x="450" y="20" width="200" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="47.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Open-Meteo</text>
+<text x="550.0" y="69.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">JSON · погода</text>
+<rect x="450" y="116" width="200" height="84" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="143.0" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="bold" fill="#202020" text-anchor="middle">Подготовка погоды</text>
+<text x="550.0" y="165.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Суточные показатели</text>
+<text x="550.0" y="184.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Месячная агрегация</text>
+<rect x="665" y="20" width="200" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="765.0" y="47.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">ECB и SNB</text>
+<text x="765.0" y="69.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">PDF · решения</text>
+<rect x="665" y="116" width="200" height="84" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="765.0" y="144.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Обработка PDF</text>
+<text x="765.0" y="166.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Извлечение ставок</text>
+<text x="765.0" y="185.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Аннотации, TF-IDF</text>
+<rect x="880" y="20" width="200" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="980.0" y="47.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">OurAirports</text>
+<text x="980.0" y="69.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">CSV · справочник</text>
+<rect x="880" y="116" width="200" height="84" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="980.0" y="144.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Справочник ICAO</text>
+<text x="980.0" y="166.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">ICAO, страны</text>
+<text x="980.0" y="185.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Координаты</text>
+<rect x="20" y="240" width="1060" height="64" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="267.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Объединение и контроль качества</text>
+<text x="550.0" y="289.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Ключи ICAO, дата, месяц, год; проверка пропусков и дубликатов</text>
+<rect x="340" y="336" width="420" height="64" fill="#f2f2f2" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="363.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Хранилище DuckDB</text>
+<text x="550.0" y="385.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Таблицы фактов, справочники, Parquet</text>
+<rect x="20" y="448" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="180.0" y="473.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Анализ закономерностей</text>
+<text x="180.0" y="495.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Сезонность, часы, маршруты</text>
+<text x="180.0" y="514.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">и операторы</text>
+<rect x="20" y="556" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="180.0" y="581.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Проверка зависимостей</text>
+<text x="180.0" y="603.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Погода, ставки, статистические</text>
+<text x="180.0" y="622.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">тесты Wald / HAC / BH</text>
+<rect x="390" y="448" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="473.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Подготовка выборок</text>
+<text x="550.0" y="495.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Календарь, лаги 1 / 7 / 14</text>
+<text x="550.0" y="514.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Train 2023 / Val 2024 / Test 2025</text>
+<rect x="390" y="556" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="581.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Обучение и оценка</text>
+<text x="550.0" y="603.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Seasonal Naive, Ridge, CatBoost</text>
+<text x="550.0" y="622.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Optuna; MAE, RMSE, sMAPE, Recall</text>
+<rect x="760" y="448" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="920.0" y="473.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Сравнение обработки</text>
+<text x="920.0" y="495.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">pandas и DuckDB</text>
+<text x="920.0" y="514.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Загрузка, слияние, обработка</text>
+<rect x="760" y="556" width="320" height="78" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="920.0" y="581.0" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Сравнение моделей</text>
+<text x="920.0" y="603.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Время обучения и прогноза</text>
+<text x="920.0" y="622.0" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Качество прогнозирования</text>
+<rect x="20" y="674" width="1060" height="64" fill="#f2f2f2" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="550.0" y="701.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Сохранение результатов</text>
+<text x="550.0" y="723.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">CSV, прогнозы, метрики, графики и экспорт Parquet</text>
+<rect x="155" y="788" width="350" height="68" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="330.0" y="817.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Интерактивный дашборд</text>
+<text x="330.0" y="839.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Streamlit и Plotly</text>
+<rect x="595" y="788" width="350" height="68" fill="#fff" stroke="#4a4a4a" stroke-width="1.2"/>
+<text x="770.0" y="817.5" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="bold" fill="#202020" text-anchor="middle">Оценка бизнес-цели</text>
+<text x="770.0" y="839.5" font-family="Arial, Liberation Sans, sans-serif" font-size="15" fill="#202020" text-anchor="middle">Прогноз нагрузки и выявление пиков</text>
+</svg>
